@@ -1,0 +1,15 @@
+D:\back end.net\ass4\ass4\bin\Debug\net10.0\ass4.exe
+D:\back end.net\ass4\ass4\bin\Debug\net10.0\ass4.deps.json
+D:\back end.net\ass4\ass4\bin\Debug\net10.0\ass4.runtimeconfig.json
+D:\back end.net\ass4\ass4\bin\Debug\net10.0\ass4.dll
+D:\back end.net\ass4\ass4\bin\Debug\net10.0\ass4.pdb
+D:\back end.net\ass4\ass4\obj\Debug\net10.0\ass4.GeneratedMSBuildEditorConfig.editorconfig
+D:\back end.net\ass4\ass4\obj\Debug\net10.0\ass4.AssemblyInfoInputs.cache
+D:\back end.net\ass4\ass4\obj\Debug\net10.0\ass4.AssemblyInfo.cs
+D:\back end.net\ass4\ass4\obj\Debug\net10.0\ass4.csproj.CoreCompileInputs.cache
+D:\back end.net\ass4\ass4\obj\Debug\net10.0\ass4.dll
+D:\back end.net\ass4\ass4\obj\Debug\net10.0\refint\ass4.dll
+D:\back end.net\ass4\ass4\obj\Debug\net10.0\ass4.pdb
+D:\back end.net\ass4\ass4\obj\Debug\net10.0\ass4.genruntimeconfig.cache
+D:\back end.net\ass4\ass4\obj\Debug\net10.0\ref\ass4.dll
+D:\back end.net\ass4\ass4\obj\Debug\net10.0\ass4.csproj.Up2Date
